@@ -1,0 +1,93 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Checking FlowProof/Profile.lean
+Checking FlowProof/Features.lean
+Checking FlowProof/Euler.lean
+Checking FlowProof/Certificate.lean
+Checking FlowProof/Derivative.lean
+Checking FlowProof/Gains.lean
+Checking FlowProof/Trajectory.lean
+Checking FlowProof/Control.lean
+Checking FlowProof/Geometry.lean
+Checking FlowProof/Rollout.lean
+Checking FlowProof/Stability.lean
+Checking FlowProof/Comparison.lean
+Checking FlowProof/Scalar.lean
+Checking FlowProof.lean
+Checking Audit.lean
+'FlowProof.Gain.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.table_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Evaluation.alignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Evaluation.equal_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Rollout.persistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Design.margin_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Design.slope_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Design.lower_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Design.margin_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Design.at_tie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Design.lower_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Design.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Design.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.density_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.slope_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.part_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.density_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.boundary_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.g_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.free_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.gamma_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.response_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.noise_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.one_amplifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.one_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.nine_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.nine_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Feature.state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Feature.unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Feature.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Feature.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Feature.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Feature.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Feature.pythagoras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Feature.strict_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.psi_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.g_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.deriv_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.g_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.rho_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.rho_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.rho_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.g_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.g_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.tracking_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.sat_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.correction_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.projector_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.matched_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.risk_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.b_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.fluctuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Rollout.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Rollout.bound_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Rollout.corr_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Rollout.domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Rollout.corr_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Rollout.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Rollout.total_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Rollout.total_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Rollout.correction_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Scalar.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Scalar.ode_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.margin_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.factor_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.path_solves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlowProof.Gain.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. All 76 public theorems checked. Only standard Lean axioms used.
